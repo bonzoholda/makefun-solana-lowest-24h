@@ -1,6 +1,8 @@
 """make.fun bounty: Prediction: Solana's Lowest Price in the Next 24 Hours.
 
 Writes one line of text to /output/entry.txt (1-280 characters, UTF-8).
+The line leads with the predicted 24h low, then one clause of reasoning;
+the price is the call, the clause is the justification.
 """
 
 import os
